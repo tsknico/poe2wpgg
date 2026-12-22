@@ -14,6 +14,8 @@ GOOD TO KNOW
 - Needs Windows 11 (or 10) with Edge or Chrome, and internet. Nothing has to be installed.
 - Every start looks for a new version. Your settings and live rates are kept.
 - Everything runs on your own PC. The program does not ask for a login and does not touch the game.
+- Open a price list in the game and press Ctrl + Y: the program reads the prices from the screen.
+  The key can be changed at the top of the window. The game has to run in windowed mode.
 - It only shows prices and routes. Every trade is made by hand.
 - To remove it, close it and delete the folder.
 
