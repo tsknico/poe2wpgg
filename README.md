@@ -3,7 +3,7 @@
 **[Download PoE2-Tools.zip](https://github.com/tsknico/poe2wpgg/raw/main/PoE2-Tools.zip)**
 
 ```text
-PoE2 Tools - currency routes, 3-to-1 upgrades, tablet prices and a tablet sniper for Path of Exile 2
+PoE2 Tools - finds profitable currency routes for Path of Exile 2
 
 START
 1. Extract the whole ZIP file into a folder of your choice.
